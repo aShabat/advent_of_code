@@ -26,9 +26,9 @@ Example ←
 
 Input ← Util.LoadInput 1
 
-# ≡(⋕°□)↘(¯1)°/$"_\n_"Input
-# /×↙3⊏⍖⊕(⊃⧻⊢)⊸⊛
-# Util.SendAnswer 1 1
+≡(⋕°□)↘(¯1)°/$"_\n_"Input
+/×↙3⊏⍖⊕(⊃⧻⊢)⊸⊛
+Util.SendAnswer 1 1
 
 ≡(⋕°□)↘(¯1)°/$"_\n_"Input
 /×↙3⊏⍏⊕(⊃⧻⊢)⊸⊛
