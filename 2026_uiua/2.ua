@@ -3,7 +3,7 @@
 Input ← LoadInput 2
 
 Pattern ← "roygbv"
-Parse   ← ⊗Pattern
+Parse   ← ⋉Pattern
 
 Input
 /++×6⊸(≤0)-⊸(⬚0↻¯1)≡Parse↘(¯1)
